@@ -1,0 +1,107 @@
+.typewriter-text {
+    display: inline-block;
+    font-size: 2rem;
+    font-weight: bold;
+    color: black;
+    border-right: 3px solid #333;
+    padding-right: 5px;
+}
+
+.chat-section{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    /* justify-content: center; */
+    display: flex;
+    flex-direction: column;
+    /* align-items: center;
+    text-align: center; */
+    background: #ECE9E6;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #FFFFFF, #ECE9E6);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #FFFFFF, #ECE9E6); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+.chat-div{
+    position: relative;
+    width: 100%;
+    /* height: auto; */
+    justify-content: end;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    /* align-items: end; */
+    text-align: center;
+    /* background-color: #229954; */
+    flex-shrink: 0;
+}
+
+.chat-box{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+
+.chat-input{
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+.chat-message{
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    /* align-items: end; */
+    text-align: center;
+}
+
+.user-message{
+    position: relative;
+    max-width: 70%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    text-align: end;
+    justify-content: flex-end; /* Aligns content to the far right */
+    margin-left: auto; /* Pushes the element to the far right */
+    padding: 8px;
+    background-color: #e4f0f9;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.bot-message{
+    position: relative;
+    width: 70%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    /* align-items: start; */
+    text-align: start;
+    justify-content: start;
+    margin-right: auto; /* Pushes the element to the far left */
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.chat-history{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    justify-content: start;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    text-align: start;
+}
+
+.submit-chat:hover{
+    cursor: pointer;
+}
