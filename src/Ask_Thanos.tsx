@@ -7,6 +7,7 @@ import Api from "./apis/apis";
 // @ts-expect-error this is to ignore js api file
 import { ROUTES } from "./apis/endpoints";
 import TypewriterEffect from "./widgets/TypewriterEffect";
+import Loader from "./widgets/Loader";
 // import { m } from "framer-motion";
 
 type Message = {
@@ -140,7 +141,7 @@ const AskThanos: React.FC = () => {
             <div className="container" style={{height: '100%', overflowY: 'scroll'}}>
                 <div className="top-div my-4">
                     {/* <Icon icon="material-symbols:arrow-back-rounded" onClick={()=>{navigate("/settings/support")}} className="back-arrow" width="44" height="44" /> */}
-                    ECOBANK SUPPORT CHAT BOT
+                    SOLIS FINANCE
                 </div>
                 <Row>
                 <Col md={12} sm={12} xs={12}>
@@ -151,7 +152,7 @@ const AskThanos: React.FC = () => {
                                 <div key={index} className="chat-message">
                                     <div className="user-message">{chat.user}</div>
                                     {isLoading && index === chatHistory.length - 1 ? (
-                                        <div className="bot-message loading">Loading...</div>
+                                        <div className="bot-message loading"><Loader /></div>
                                     ) : (
                                         <div className="bot-message"><TypewriterEffect text={chat.bot} /></div>
                                         // <div className="bot-message">{chat.bot}</div>
