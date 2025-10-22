@@ -5,6 +5,6 @@ import react from '@vitejs/plugin-react-swc'
 export default defineConfig({
   plugins: [react()],
   server: {
-    allowedHosts: ['ce1957bc5277.ngrok-free.app']
+    allowedHosts: ['solis.readils.com']
   }
 })
