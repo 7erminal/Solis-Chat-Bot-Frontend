@@ -141,7 +141,7 @@ const AskThanos: React.FC = () => {
             <div className="container" style={{height: '100%', overflowY: 'scroll'}}>
                 <div className="top-div my-4">
                     {/* <Icon icon="material-symbols:arrow-back-rounded" onClick={()=>{navigate("/settings/support")}} className="back-arrow" width="44" height="44" /> */}
-                    SOLIS FINANCE
+                    ECOBANK SUPPORT CHAT BOT
                 </div>
                 <Row>
                 <Col md={12} sm={12} xs={12}>
